@@ -1,0 +1,41 @@
+# Local credentials and developer configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.keystore
+*.jks
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
+
+# Go binaries and local profiling output
+/server/bin/
+/server/server
+/server/loadgen
+/server/seed
+*.exe
+*.test
+*.prof
+*.pprof
+coverage.out
+
+# Unity generated files; keep Assets and .meta files
+/client/[Ll]ibrary/
+/client/[Tt]emp/
+/client/[Oo]bj/
+/client/[Bb]uilds/
+/client/[Bb]uild/
+/client/[Ll]ogs/
+/client/[Uu]ser[Ss]ettings/
+/client/[Mm]emoryCaptures/
+/client/[Rr]ecordings/
+/client/.vs/
+/client/*.csproj
+/client/*.sln
+/client/*.slnx
+/client/*.user
